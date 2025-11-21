@@ -14,3 +14,11 @@
 - rule: ATTRACTIVE, SIMILAR, MIXED, or MIXED2_FRUSTRATION
 - replacement: whether paired agents are replaced
 - nonSpatialModel: true = original model, false = spatial
+
+## Decision Rules
+- p1 (ATTRACTIVE): probability based on partner's attractiveness
+- p2 (SIMILAR): probability based on similarity of attractiveness
+- p3 (MIXED): average of p1 and p2
+- p4 (MIXED2_FRUSTRATION): weighted combo using frustration level
+- ctRule: increases acceptance over time (convergence over dates)
+- frRule: reduces choosiness as frustration grows
