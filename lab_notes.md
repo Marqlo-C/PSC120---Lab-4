@@ -22,3 +22,9 @@
 - p4 (MIXED2_FRUSTRATION): weighted combo using frustration level
 - ctRule: increases acceptance over time (convergence over dates)
 - frRule: reduces choosiness as frustration grows
+
+## First Run
+- Ran ATTRACTIVE rule, choosiness=3, non-spatial, no replacement
+- Population 1000M/1000F, maxAttractiveness=10
+- Observed typical assortative mating pattern
+- More attractive agents pair with more attractive partners
