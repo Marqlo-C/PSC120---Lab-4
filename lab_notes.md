@@ -28,3 +28,11 @@
 - Population 1000M/1000F, maxAttractiveness=10
 - Observed typical assortative mating pattern
 - More attractive agents pair with more attractive partners
+
+## Part 1 - Varying Choosiness (ATTRACTIVE rule, no replacement)
+
+### Choosiness = 1
+- Ran 3 trials, non-spatial model
+- Pairing distribution fairly uniform
+- Less sorting by attractiveness at choosiness=1
+- Convergence is quick
