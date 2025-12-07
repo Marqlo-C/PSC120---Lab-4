@@ -36,3 +36,8 @@
 - Pairing distribution fairly uniform
 - Less sorting by attractiveness at choosiness=1
 - Convergence is quick
+
+### Choosiness = 2
+- Increased exponent sharpens probability curve
+- More sorting visible compared to choosiness=1
+- Agents in top attractiveness bracket pair together more often
