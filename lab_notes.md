@@ -41,3 +41,9 @@
 - Increased exponent sharpens probability curve
 - More sorting visible compared to choosiness=1
 - Agents in top attractiveness bracket pair together more often
+
+### Choosiness = 3
+- Strong assortative sorting
+- Low-attractiveness agents struggle to pair
+- Distribution shows clear stratification by attractiveness tier
+- Matches expected behavior from lecture
