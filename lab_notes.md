@@ -47,3 +47,9 @@
 - Low-attractiveness agents struggle to pair
 - Distribution shows clear stratification by attractiveness tier
 - Matches expected behavior from lecture
+
+### Summary: ATTRACTIVE Rule
+- Higher choosiness = stronger sorting by attractiveness
+- At choosiness=1, almost random pairing
+- At choosiness=3, strong assortative matching
+- ctRule (convergence over time) reduces unpaired agents
