@@ -53,3 +53,10 @@
 - At choosiness=1, almost random pairing
 - At choosiness=3, strong assortative matching
 - ctRule (convergence over time) reduces unpaired agents
+
+## Part 1 - SIMILAR Rule (no replacement)
+
+### Choosiness = 1
+- p2 rule: prefers partners with similar attractiveness score
+- At choosiness=1, weak similarity preference
+- Distribution resembles random pairing
