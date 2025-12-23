@@ -60,3 +60,7 @@
 - p2 rule: prefers partners with similar attractiveness score
 - At choosiness=1, weak similarity preference
 - Distribution resembles random pairing
+
+### Choosiness = 2
+- Tighter clustering around similar attractiveness pairs
+- Mid-range agents pair faster than extremes
