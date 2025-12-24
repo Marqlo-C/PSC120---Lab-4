@@ -64,3 +64,12 @@
 ### Choosiness = 2
 - Tighter clustering around similar attractiveness pairs
 - Mid-range agents pair faster than extremes
+
+### Choosiness = 3
+- Very strong similarity preference
+- Agents near attractiveness extremes have harder time finding matches
+
+### ATTRACTIVE vs SIMILAR comparison
+- ATTRACTIVE: high-attractiveness agents always preferred
+- SIMILAR: pairing depends on how close the scores are
+- SIMILAR produces more symmetric distribution at extremes
