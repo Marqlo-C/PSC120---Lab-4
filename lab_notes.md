@@ -73,3 +73,10 @@
 - ATTRACTIVE: high-attractiveness agents always preferred
 - SIMILAR: pairing depends on how close the scores are
 - SIMILAR produces more symmetric distribution at extremes
+
+## Part 1 - MIXED Rule (no replacement)
+
+### Choosiness = 1
+- p3 = average of p1 and p2
+- Blends attractive and similarity preferences
+- Distribution intermediate between ATTRACTIVE and SIMILAR
