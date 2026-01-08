@@ -80,3 +80,7 @@
 - p3 = average of p1 and p2
 - Blends attractive and similarity preferences
 - Distribution intermediate between ATTRACTIVE and SIMILAR
+
+### Choosiness = 2
+- Sorting stronger than choosiness=1
+- Both attractiveness level and similarity influence outcomes
