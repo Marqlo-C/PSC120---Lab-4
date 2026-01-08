@@ -84,3 +84,8 @@
 ### Choosiness = 2
 - Sorting stronger than choosiness=1
 - Both attractiveness level and similarity influence outcomes
+
+### Choosiness = 3
+- Strong combined sorting effect
+- High-attractiveness agents still preferred but similarity also matters
+- Results closer to ATTRACTIVE than SIMILAR at high choosiness
