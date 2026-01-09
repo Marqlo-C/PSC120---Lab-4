@@ -89,3 +89,9 @@
 - Strong combined sorting effect
 - High-attractiveness agents still preferred but similarity also matters
 - Results closer to ATTRACTIVE than SIMILAR at high choosiness
+
+## Part 2 - With Replacement
+- replacement=true: paired agents are replaced by new agents
+- Population stays constant over time
+- Allows longer simulation runs
+- Steady-state distribution emerges
