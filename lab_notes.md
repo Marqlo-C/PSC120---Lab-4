@@ -95,3 +95,9 @@
 - Population stays constant over time
 - Allows longer simulation runs
 - Steady-state distribution emerges
+
+### With Replacement - ATTRACTIVE Rule
+- Steady-state distribution stabilizes after initial transient
+- High-attractiveness agents still sort together
+- Population replenishment smooths out distribution over time
+- Choosiness=3 maintains strong sorting even at steady state
