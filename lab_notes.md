@@ -101,3 +101,8 @@
 - High-attractiveness agents still sort together
 - Population replenishment smooths out distribution over time
 - Choosiness=3 maintains strong sorting even at steady state
+
+### With Replacement - SIMILAR Rule
+- Steady-state achieved faster than ATTRACTIVE under replacement
+- Similarity clustering persists in steady state
+- Middle-range agents dominate pairings over time
