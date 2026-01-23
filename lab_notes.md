@@ -111,3 +111,8 @@
 - Intermediate steady-state between ATTRACTIVE and SIMILAR
 - Replacement does not significantly change qualitative behavior
 - Key difference from no-replacement: lower-attractiveness agents eventually pair due to ctRule
+
+## Part 3 - MIXED2_FRUSTRATION Rule
+- p4 uses frRule to shift weight between p1 and p2
+- As frustration increases, agents shift from ATTRACTIVE to SIMILAR preference
+- maxFrustration parameter caps frustration level
