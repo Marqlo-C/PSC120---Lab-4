@@ -106,3 +106,8 @@
 - Steady-state achieved faster than ATTRACTIVE under replacement
 - Similarity clustering persists in steady state
 - Middle-range agents dominate pairings over time
+
+### With Replacement - MIXED Rule
+- Intermediate steady-state between ATTRACTIVE and SIMILAR
+- Replacement does not significantly change qualitative behavior
+- Key difference from no-replacement: lower-attractiveness agents eventually pair due to ctRule
