@@ -116,3 +116,8 @@
 - p4 uses frRule to shift weight between p1 and p2
 - As frustration increases, agents shift from ATTRACTIVE to SIMILAR preference
 - maxFrustration parameter caps frustration level
+
+### MIXED2_FRUSTRATION - choosiness=1, no replacement
+- Low choosiness dampens frustration effect
+- Distribution close to random at choosiness=1
+- Frustration shift barely visible
