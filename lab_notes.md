@@ -121,3 +121,8 @@
 - Low choosiness dampens frustration effect
 - Distribution close to random at choosiness=1
 - Frustration shift barely visible
+
+### MIXED2_FRUSTRATION - choosiness=2 and 3
+- choosiness=2: modest frustration effect visible
+- choosiness=3: strong effect - frustrated agents broaden preferences
+- High-choosiness frustrated agents more likely to settle for dissimilar partners
