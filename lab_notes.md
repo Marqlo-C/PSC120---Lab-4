@@ -126,3 +126,9 @@
 - choosiness=2: modest frustration effect visible
 - choosiness=3: strong effect - frustrated agents broaden preferences
 - High-choosiness frustrated agents more likely to settle for dissimilar partners
+
+### Varying maxFrustration
+- maxFrustration=10: frustration kicks in quickly, agents adjust early
+- maxFrustration=30: moderate transition point
+- maxFrustration=50 (default): slow transition, similar to MIXED at early rounds
+- Lower maxFrustration = faster convergence to SIMILAR-like behavior
