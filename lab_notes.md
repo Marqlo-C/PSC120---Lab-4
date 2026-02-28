@@ -132,3 +132,9 @@
 - maxFrustration=30: moderate transition point
 - maxFrustration=50 (default): slow transition, similar to MIXED at early rounds
 - Lower maxFrustration = faster convergence to SIMILAR-like behavior
+
+### maxFrustration Comparison Summary
+- maxFrustration=10: rapid shift, broader pairing distribution
+- maxFrustration=50: slow shift, more selective pairing
+- Effect is most pronounced at choosiness=3
+- With replacement, maxFrustration=10 produces more uniform steady-state
