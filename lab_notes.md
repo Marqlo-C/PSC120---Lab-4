@@ -138,3 +138,10 @@
 - maxFrustration=50: slow shift, more selective pairing
 - Effect is most pronounced at choosiness=3
 - With replacement, maxFrustration=10 produces more uniform steady-state
+
+## Part 4 - Varying maxAttractiveness
+
+### maxAttractiveness=5
+- Compressed attractiveness scale
+- Less differentiation between agents
+- Faster pairing overall since scale granularity is lower
