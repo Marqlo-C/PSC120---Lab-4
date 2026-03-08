@@ -145,3 +145,12 @@
 - Compressed attractiveness scale
 - Less differentiation between agents
 - Faster pairing overall since scale granularity is lower
+
+### maxAttractiveness=10 (default)
+- Standard behavior as established in earlier runs
+
+### maxAttractiveness=100
+- Finer-grained attractiveness differentiation
+- Stronger sorting effect at choosiness=3
+- More unpaired agents at end compared to maxAttractiveness=10
+- Wider spread in pairing distribution
