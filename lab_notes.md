@@ -154,3 +154,9 @@
 - Stronger sorting effect at choosiness=3
 - More unpaired agents at end compared to maxAttractiveness=10
 - Wider spread in pairing distribution
+
+## Part 5 - Spatial Model
+- nonSpatialModel=false: agents move on 2D grid
+- dateSearchRadius determines local neighborhood size
+- Agents can only date neighbors within dateSearchRadius
+- spatial model adds geographic constraint to pairings
