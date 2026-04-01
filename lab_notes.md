@@ -160,3 +160,9 @@
 - dateSearchRadius determines local neighborhood size
 - Agents can only date neighbors within dateSearchRadius
 - spatial model adds geographic constraint to pairings
+
+### Spatial - ATTRACTIVE Rule
+- Local search radius limits partner pool
+- Sorting effect weaker than non-spatial ATTRACTIVE
+- Agents near high-attractiveness clusters pair faster
+- Geographic clustering visible in simulation
