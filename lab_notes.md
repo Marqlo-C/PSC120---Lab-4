@@ -166,3 +166,8 @@
 - Sorting effect weaker than non-spatial ATTRACTIVE
 - Agents near high-attractiveness clusters pair faster
 - Geographic clustering visible in simulation
+
+### Spatial - SIMILAR Rule
+- Local neighborhoods produce similarity-based clusters
+- Similar to non-spatial SIMILAR but with spatial correlation
+- Agents in same neighborhood tend to have similar attractiveness after sorting
