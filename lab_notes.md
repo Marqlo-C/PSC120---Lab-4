@@ -171,3 +171,8 @@
 - Local neighborhoods produce similarity-based clusters
 - Similar to non-spatial SIMILAR but with spatial correlation
 - Agents in same neighborhood tend to have similar attractiveness after sorting
+
+### Spatial - MIXED Rule
+- Combined spatial + mixed preference
+- Intermediate between spatial ATTRACTIVE and SIMILAR
+- Spatial constraint reduces overall sorting strength
