@@ -176,3 +176,9 @@
 - Combined spatial + mixed preference
 - Intermediate between spatial ATTRACTIVE and SIMILAR
 - Spatial constraint reduces overall sorting strength
+
+### Spatial vs Non-Spatial Comparison
+- Non-spatial: global partner pool, stronger sorting
+- Spatial: local pool, weaker sorting but adds geographic structure
+- Spatial model more realistic for physical proximity dating
+- Both converge to similar qualitative patterns at high choosiness
