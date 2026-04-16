@@ -182,3 +182,9 @@
 - Spatial: local pool, weaker sorting but adds geographic structure
 - Spatial model more realistic for physical proximity dating
 - Both converge to similar qualitative patterns at high choosiness
+
+### dateSearchRadius Analysis
+- radius=1: very local, only immediate neighbors
+- Small radius slows pairing rate significantly
+- With replacement + spatial: steady-state takes longer to reach
+- radius=1 most realistic for physical proximity model
