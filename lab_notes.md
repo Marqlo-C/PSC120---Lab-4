@@ -188,3 +188,9 @@
 - Small radius slows pairing rate significantly
 - With replacement + spatial: steady-state takes longer to reach
 - radius=1 most realistic for physical proximity model
+
+## Part 6 - Parameter Sweep
+- Systematically varying maxAttractiveness in spatial model
+- maxAttractiveness=5: less differentiation, faster pairing in spatial model
+- maxAttractiveness=10: standard
+- maxAttractiveness=100: strong sorting even in spatial model at choosiness=3
