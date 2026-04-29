@@ -194,3 +194,9 @@
 - maxAttractiveness=5: less differentiation, faster pairing in spatial model
 - maxAttractiveness=10: standard
 - maxAttractiveness=100: strong sorting even in spatial model at choosiness=3
+
+### Spatial MIXED2_FRUSTRATION
+- Frustration effects persist in spatial model
+- Geographic constraints add noise to frustration-driven shifts
+- maxFrustration=10 in spatial: agents settle quickly with nearby partners
+- Most interesting interaction: spatial + high frustration + low maxAttractiveness
