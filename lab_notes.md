@@ -200,3 +200,11 @@
 - Geographic constraints add noise to frustration-driven shifts
 - maxFrustration=10 in spatial: agents settle quickly with nearby partners
 - Most interesting interaction: spatial + high frustration + low maxAttractiveness
+
+## Part 7 - Population Size Effects
+
+### Population = 200 (100M/100F)
+- Smaller population: faster convergence
+- More variability in outcomes across runs
+- Geographic clusters more pronounced in spatial model
+- dateSearchRadius=1 causes some agents to go unpaired longer
