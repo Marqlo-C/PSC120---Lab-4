@@ -208,3 +208,9 @@
 - More variability in outcomes across runs
 - Geographic clusters more pronounced in spatial model
 - dateSearchRadius=1 causes some agents to go unpaired longer
+
+### Population = 2000 (1000M/1000F)
+- Larger population: smoother distributions
+- Less variability across runs
+- Spatial clustering less pronounced with larger pool
+- dateSearchRadius=1 still limits pairing but more partners available nearby
