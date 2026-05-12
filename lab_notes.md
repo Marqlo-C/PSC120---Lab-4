@@ -214,3 +214,9 @@
 - Less variability across runs
 - Spatial clustering less pronounced with larger pool
 - dateSearchRadius=1 still limits pairing but more partners available nearby
+
+### Population Size Summary
+- Small population (200): high variance, fast convergence, more clustering
+- Large population (2000): low variance, slower convergence, smoother distribution
+- Effect is larger in spatial model than non-spatial
+- Qualitative behavior (rule effects) preserved across population sizes
