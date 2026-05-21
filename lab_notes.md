@@ -220,3 +220,12 @@
 - Large population (2000): low variance, slower convergence, smoother distribution
 - Effect is larger in spatial model than non-spatial
 - Qualitative behavior (rule effects) preserved across population sizes
+
+## Write-Up Draft
+
+### Parts 1-3: Choosiness Effects
+- Key finding: choosiness exponent is the primary driver of sorting strength
+- ATTRACTIVE rule: high-attractiveness agents always favored, choosiness amplifies this
+- SIMILAR rule: choosiness amplifies similarity preference symmetrically
+- MIXED rule: choosiness amplifies both effects simultaneously
+- MIXED2_FRUSTRATION: frustration decouples choosiness from late-round behavior
