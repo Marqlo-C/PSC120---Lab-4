@@ -229,3 +229,9 @@
 - SIMILAR rule: choosiness amplifies similarity preference symmetrically
 - MIXED rule: choosiness amplifies both effects simultaneously
 - MIXED2_FRUSTRATION: frustration decouples choosiness from late-round behavior
+
+### Parts 4-5: Scale and Space Effects
+- maxAttractiveness scales the distribution without changing qualitative patterns
+- Higher maxAttractiveness = more inequality in pairing outcomes
+- Spatial model fundamentally changes partner availability
+- Local search radius creates geographic assortment layered over preference assortment
