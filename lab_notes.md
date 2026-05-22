@@ -235,3 +235,9 @@
 - Higher maxAttractiveness = more inequality in pairing outcomes
 - Spatial model fundamentally changes partner availability
 - Local search radius creates geographic assortment layered over preference assortment
+
+### Part 6: Frustration in Spatial Model
+- Frustration effects are dampened by spatial constraints
+- Agents surrounded by dissimilar neighbors benefit most from frustration lowering standards
+- Low maxFrustration in spatial context: agents pair quickly with whoever is nearby
+- Interaction between spatial proximity and frustration is strongest at low populations
