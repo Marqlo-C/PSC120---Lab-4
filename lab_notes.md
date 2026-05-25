@@ -241,3 +241,9 @@
 - Agents surrounded by dissimilar neighbors benefit most from frustration lowering standards
 - Low maxFrustration in spatial context: agents pair quickly with whoever is nearby
 - Interaction between spatial proximity and frustration is strongest at low populations
+
+### Part 7: Combined Parameter Analysis
+- Population size interacts with all other parameters
+- Small population + spatial + low maxFrustration: fastest convergence scenario
+- Large population + non-spatial + high choosiness: slowest convergence, strongest sorting
+- Real-world implication: community size and geographic constraint both shape mate selection
