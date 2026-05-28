@@ -247,3 +247,11 @@
 - Small population + spatial + low maxFrustration: fastest convergence scenario
 - Large population + non-spatial + high choosiness: slowest convergence, strongest sorting
 - Real-world implication: community size and geographic constraint both shape mate selection
+
+## Graph Review Notes
+
+### Confirmed from visual inspection:
+- No-replacement graphs show declining unpaired pool over time (expected)
+- With-replacement graphs reach steady state (flat paired rate)
+- ATTRACTIVE choosiness=3 shows most skewed pairing distribution
+- SIMILAR choosiness=3 shows most symmetric distribution around median attractiveness
