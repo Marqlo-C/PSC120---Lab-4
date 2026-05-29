@@ -255,3 +255,9 @@
 - With-replacement graphs reach steady state (flat paired rate)
 - ATTRACTIVE choosiness=3 shows most skewed pairing distribution
 - SIMILAR choosiness=3 shows most symmetric distribution around median attractiveness
+
+### Spatial Graph Observations:
+- Spatial ATTRACTIVE: lower coupling rate than non-spatial equivalent
+- dateSearchRadius=1 visible in slower convergence curves
+- Population=2000 spatial graphs smoother than population=200
+- MIXED2_FRUSTRATION spatial: unique S-curve shape in pairing rate
