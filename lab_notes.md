@@ -261,3 +261,13 @@
 - dateSearchRadius=1 visible in slower convergence curves
 - Population=2000 spatial graphs smoother than population=200
 - MIXED2_FRUSTRATION spatial: unique S-curve shape in pairing rate
+
+## Final Conclusions
+
+1. Choosiness is the most impactful single parameter - amplifies any rule
+2. Rule type determines the shape of assortative mating (ATTRACTIVE=skewed, SIMILAR=symmetric)
+3. Replacement converts a transient process to a steady-state one
+4. Frustration provides a realistic mechanism for settling behavior
+5. Spatial constraints reduce sorting efficiency but add geographic structure
+6. Population size affects variance and convergence speed, not qualitative patterns
+7. maxAttractiveness scales outcomes without changing the underlying dynamics
