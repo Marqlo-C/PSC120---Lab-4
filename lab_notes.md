@@ -281,3 +281,10 @@
 - [x] Part 6: Spatial + parameter sweep
 - [x] Part 7: Population size comparison
 - [x] All graphs saved in 'graph images' folder
+
+## Submission Notes
+- All simulation runs completed
+- Graphs organized and labeled
+- Analysis covers all 7 parts of the lab
+- Key insight: KH model demonstrates that simple preference rules + local constraints produce realistic-looking assortative mating patterns
+- Model limitations: no learning, no long-term relationships, binary pairing outcome
