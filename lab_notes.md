@@ -271,3 +271,13 @@
 5. Spatial constraints reduce sorting efficiency but add geographic structure
 6. Population size affects variance and convergence speed, not qualitative patterns
 7. maxAttractiveness scales outcomes without changing the underlying dynamics
+
+## Final Review Checklist
+- [x] Part 1: All 3 rules x choosiness 1/2/3 no-replacement
+- [x] Part 2: With-replacement equivalents
+- [x] Part 3: MIXED2_FRUSTRATION with varying maxFrustration
+- [x] Part 4: Varying maxAttractiveness
+- [x] Part 5: Spatial model experiments
+- [x] Part 6: Spatial + parameter sweep
+- [x] Part 7: Population size comparison
+- [x] All graphs saved in 'graph images' folder
