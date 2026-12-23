@@ -1,6 +1,6 @@
 # Lab notes: KH mate-choice model
 
-PSC 120, Lab 4. These notes cover all seven parts of the lab. Every number is an average over 20 runs with different random seeds, taken from [`experiments/results.csv`](experiments/results.csv). See [the README](README.md) for what the project is and how to run it.
+PSC 120, Lab 4. These notes cover all seven parts of the lab. Numbers are averages over 20 runs with different random seeds. All of them come from [`experiments/results.csv`](experiments/results.csv), except the average attractiveness of early and late couples in Parts 1 and 2, which came from a separate set of 20 runs. See [the README](README.md) for what the project is and how to run it.
 
 ## The question
 
@@ -108,7 +108,7 @@ Local dating weakens matching under every rule, but the order of the rules stays
 
 What matters is how many possible partners are in reach. With 200 agents and a radius of 1, dates are rare and matching is weakest. A wide radius removes almost all of the population effect.
 
-## Charts to redo
+## Known chart problems
 
 Five of the 64 saved charts do not match what the model produces at the settings in their file names:
 

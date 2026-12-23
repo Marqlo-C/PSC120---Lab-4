@@ -69,7 +69,7 @@ You can change the rule, choosiness, population and the other settings in the mo
 |---|---|
 | [`kh-models-charts.zip_expanded/…/khModel`](kh-models-charts.zip_expanded/kh-models-charts/src/khModel) | The model. `Agent.java` holds the dating rules, `Environment.java` the settings, `Experimenter.java` the correlation |
 | [`experiments`](experiments) | Batch runner and results |
-| [`graph images`](graph%20images) | 64 charts saved from the live version. [Five need redoing](lab_notes.md#charts-to-redo) |
+| [`graph images`](graph%20images) | 64 charts saved from the live version. Five [do not match their file names](lab_notes.md#known-chart-problems) |
 | `MASON.zip_expanded`, `MASONplus9.1.zip_expanded` | Libraries, not part of this project |
 
 ## Credits
